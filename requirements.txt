@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+requests
+mcp
+dotenv
+langchain
+langgraph
+langchain-mcp-adapters
+fastmcp
+langchain-community
+duckduckgo-search
